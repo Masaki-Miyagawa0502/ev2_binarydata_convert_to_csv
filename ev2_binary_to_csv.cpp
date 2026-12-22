@@ -82,7 +82,7 @@ const std::map<std::string, Columns> columns = {
       "longitude_deg", "altitude_m", "geoid_m", "course_deg", "velocity_m_s",
       "up_velocity_m_s", "accuracy_m", "alt_accuracy_m", "spd_accuracy_m_s",
       "dir_accuracy_deg", "up_spd_accuracy_m_s", "major_axis_m", "minor_axis_m",
-      "orient_deg", "hdop", "pdop", "vdop", "heading_deg",
+      "orient_deg", "hdop", "pdop", "vdop", "true_heading_deg",
       "heading_accuracy_deg", "diff_age_s", "latency_ms", "sv_type",
       "data_exist", "pos_fix_mode", "fix_indicator", "vel_fix_mode", "status",
       "hdg_sol", "baseline_m", "baseline_accuracy_m"}},
