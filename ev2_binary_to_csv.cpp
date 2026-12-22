@@ -76,7 +76,7 @@ const std::map<std::string, Columns> columns = {
       "ax_m_s2", "ay_m_s2", "az_m_s2", "temperature_raw", "temperature_c"}},
     {"gnss",
      {"device_timestamp_ms", "systime_ms", "fix_time_ms", "receiver",
-      "fix_type", "sat_cnt", "sat_view_cnt", "enb", "version",
+      "fix_type", "svnum", "sat_view_cnt", "enb", "version",
       "year", "month", "day", "hour", "minute", "second", "subsec_raw",
       "subsec_sec", "latitude_raw", "latitude_deg", "longitude_raw",
       "longitude_deg", "altitude_m", "geoid_m", "course_deg", "velocity_m_s",
